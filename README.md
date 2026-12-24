@@ -1,20 +1,20 @@
 # Hi, I'm Lala 👋
 
-🎓 BSc International IT Management | BSc Veterinary Medicine
-🔬 Incoming MSc Applied Computational Life Sciences at ZHAW
-🧬 Interested in computational genomics, biomedical AI and drug discovery
-🤖 Exploring deep learning, LLMs, RAG and scientific data analysis
+🎓 BSc International IT Management | BSc Veterinary Medicine<br>
+🔬 Incoming MSc Applied Computational Life Sciences at ZHAW<br>
+🧬 Interested in computational genomics, biomedical AI and drug discovery<br>
+🤖 Exploring deep learning, LLMs, RAG and scientific data analysis<br>
 📍 Based in Switzerland
 
 ## About Me
 
-My background combines biological sciences, software development
-and applied artificial intelligence.
+My background combines biological sciences, software development<br>
+and applied artificial intelligence.<br>
 
-I am particularly interested in developing computational solutions
-for biomedical research, integrating machine learning, statistical
-analysis and biological knowledge to address challenges in
-pharmaceutical research and healthcare.
+I am particularly interested in developing computational solutions<br>
+for biomedical research, integrating machine learning, statistical<br>
+analysis and biological knowledge to address challenges in<br>
+pharmaceutical research and healthcare.<br>
 
 
 ---
