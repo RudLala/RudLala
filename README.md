@@ -1,9 +1,20 @@
 # Hi, I'm Lala 👋
 
-🎓 BSc in International IT Management (Information Technology Major)
-🤖 AI/ML & Data Science Developer  
-🧠 Interested in Deep Learning, LLMs, RAG, and MLOps  
-🌐 Building Python and Streamlit applications
+🎓 BSc International IT Management | BSc Veterinary Medicine
+🔬 Incoming MSc Applied Computational Life Sciences at ZHAW
+🧬 Interested in computational genomics, biomedical AI and drug discovery
+🤖 Exploring deep learning, LLMs, RAG and scientific data analysis
+📍 Based in Switzerland
+
+## About Me
+
+My background combines biological sciences, software development
+and applied artificial intelligence.
+
+I am particularly interested in developing computational solutions
+for biomedical research, integrating machine learning, statistical
+analysis and biological knowledge to address challenges in
+pharmaceutical research and healthcare.
 
 
 ---
